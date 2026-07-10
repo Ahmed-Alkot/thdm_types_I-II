@@ -9,7 +9,7 @@ MODEL_TYPE = 4
 
 # The thdm package takes the bottom and charm quark masses as mq(mq) in the
 # MSbar scheme, and the top quark mass as the pole mass. The up, down, and
-# strange quark masses are taken at 2 GeV in the MSbar scheme.
+# strange quark masses are taken at 2 GeV in the MSbar scheme. 
 vev = 246.2
 MTpole = 172.5
 mbmb = 4.183
